@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Gemini Transcribe 1 & Live 1 Benchmark: 8-Hour Audio Math, 2.2% WER, API Traps & Whisper vs. Deepgram Nova-3 & Scribe — Reproducible Benchmark (gemini-transcribe-1-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/gemini-transcribe-1-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-transcribe-1-vs-whisper-deepgram-nova-3-scribe-api-benchmark"
+license: MIT
+date-released: "2026-12-11"
+preferred-citation:
+  type: article
+  title: "Gemini Transcribe 1 & Live 1 Benchmark: 8-Hour Audio Math, 2.2% WER, API Traps & Whisper vs. Deepgram Nova-3 & Scribe"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-transcribe-1-vs-whisper-deepgram-nova-3-scribe-api-benchmark"
